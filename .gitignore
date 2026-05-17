@@ -1,0 +1,25 @@
+# ===== 通达信数据文件 (TDX data) =====
+*.blk
+*.dat
+*.cfg
+*.clr
+
+# ===== 项目源码 (project source files to track) =====
+# These are tracked explicitly via git add, not via un-ignoring
+
+# ===== 备份目录 =====
+_blocknew_backup/
+backup/
+
+# ===== 临时文件 =====
+.tdx_path
+__pycache__/
+*.pyc
+.claude/
+
+# ===== 其他通达信遗留文件 =====
+/LUME
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
